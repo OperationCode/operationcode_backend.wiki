@@ -8,7 +8,7 @@ For example, let's say that you are trying to debug an issue you are working on,
 - In another, have the frontend repo
 - In the backend tab, anywhere you would have placed a `byebug`, instead add a `Rails.logger.info` statement. Like this:
 
-```
+```ruby
 Rails.logger.info "************ got to the create action"
 Rails.logger.info "************ current_user = #{current_user.inspect}"
 ```
