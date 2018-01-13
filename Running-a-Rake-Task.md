@@ -6,7 +6,7 @@ Instead, you will need to prefix the `rake` command with `docker-compose run web
 For example, if you wanted to call the [schools:populate rake task](https://github.com/OperationCode/operationcode_backend/blob/master/lib/tasks/schools_from_yml.rake#L3) in your local development environment, from the command line you would call:
 
 ```
-docker-compose run web rake populate:schools
+docker-compose run web rake schools:populate
 ```
 
 ## Established Rake Tasks
