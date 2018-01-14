@@ -11,7 +11,7 @@ docker-compose run web rake schools:populate
 
 ## Established Rake Tasks
 
-There are a number of common `rake` tasks that have been aliased in the [Makefile](https://github.com/OperationCode/operationcode_backend/blob/master/Makefile).
+There are a number of common `rake` tasks and `bin/rails` commands that have been aliased in the [Makefile](https://github.com/OperationCode/operationcode_backend/blob/master/Makefile).
 
 For example, to migrate the database, instead of calling `docker-compose run web rake db:migrate`, you can call 
 
