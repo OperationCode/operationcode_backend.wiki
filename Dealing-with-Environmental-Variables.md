@@ -153,3 +153,13 @@ $ kubectl apply -f kubernetes/operationcode_backend/deployment.yml -n operationc
 ```
 
 Wait a few minutes for the old pods to be terminated and for new pods to come up.
+
+Now, [access the production rails console](https://github.com/OperationCode/operationcode_backend/wiki/Accessing-PRODUCTION-rails-console).
+
+And, from within the console, check out your new environmental variable
+
+```
+(console) $ ENV['NEW_ENV_VARIABLE']
+```
+
+Check that it's the value you expect, and you should be good to go!
