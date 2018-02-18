@@ -149,5 +149,5 @@ See where it says env:?  We define environmental variable below it.  So POSTGRES
 Now run this command:
 
 ```
-$ kubectl apply -f kubernetes/operationcode_backend/deployment.yml
+$ kubectl apply -f kubernetes/operationcode_backend/deployment.yml -n operationcode
 ```
