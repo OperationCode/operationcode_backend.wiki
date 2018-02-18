@@ -151,3 +151,5 @@ Now run this command:
 ```
 $ kubectl apply -f kubernetes/operationcode_backend/deployment.yml -n operationcode
 ```
+
+Wait a few minutes for the old pods to be terminated and for new pods to come up.
