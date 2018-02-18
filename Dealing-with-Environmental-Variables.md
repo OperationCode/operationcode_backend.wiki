@@ -50,7 +50,7 @@ $ kubectl get pods -n operationcode
 
 And your environmental variable should be updated!
 
-## Adding a new secret/environmental variable
+## Adding a new environmental variable
 
 (This will at first look identical to the updating secrets/environmental variables process, but there are some differences later in the process.)
 
