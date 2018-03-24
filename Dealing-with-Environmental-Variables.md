@@ -91,7 +91,7 @@ Now run this command
 $ kubectl replace -f new_backend_secrets.yml -n operationcode
 ```
 
-Alright, now we need to make the containers that are backend runs in aware of this environmental variable.
+Alright, now we need to make the containers that our backend runs in aware of this environmental variable.
 
 Clone a copy of our infrastructure code repo:
 
