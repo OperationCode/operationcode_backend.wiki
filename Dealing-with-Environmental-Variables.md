@@ -146,7 +146,7 @@ See where it says env:?  We define environmental variable below it.  So POSTGRES
               key: new_env_variable
 ```
 
-Now run this command:
+Now from the root of the `operationcode_infra` repo, run this command:
 
 ```
 $ kubectl apply -f kubernetes/operationcode_backend/deployment.yml -n operationcode
