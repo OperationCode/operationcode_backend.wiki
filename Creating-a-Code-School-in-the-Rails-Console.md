@@ -13,7 +13,7 @@ code_school = CodeSchool.create(
   has_online: false,
   online_only: false,
   notes: nil,
-  is_mooc: true
+  mooc: true
 )
 
 code_school.locations.create(
