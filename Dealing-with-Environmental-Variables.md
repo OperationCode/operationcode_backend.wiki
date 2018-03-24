@@ -12,7 +12,7 @@ $ kubectl get secret backend-secrets -n operationcode -o yaml
 
 Copy the output from that command.
 
-Create a new yaml file on your workstation (i.e. new_backend_secrets.yml), then paste the output from the earlier command into that file.
+Create a new yaml file anywhere on your workstation (i.e. new_backend_secrets.yml), then paste the output from the earlier command into that file.  This is a temporary file, and should be deleted after you are done with this process.
 
 Now, remove these attributes from the file (they are either time based or reflecting state)
 * creationTimestamp, 
@@ -62,7 +62,7 @@ $ kubectl get secret backend-secrets -n operationcode -o yaml
 
 Copy the output from that command.
 
-Create a new yaml file on your workstation (i.e. new_backend_secrets.yml), then paste the output from the earlier command into that file.
+Create a new yaml file anywhere on your workstation (i.e. new_backend_secrets.yml), then paste the output from the earlier command into that file.  This is a temporary file, and should be deleted after you are done with this process.
 
 Now, remove these attributes from the file (they are either time based or reflecting state)
 * creationTimestamp, 
