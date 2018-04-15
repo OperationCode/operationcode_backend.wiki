@@ -46,6 +46,18 @@ And run this command from your local workstation to copy the file from the conta
 (local workstation) $ kubectl cp operationcode/operationcode-backend-identifer:/app/user_data.csv ./user_data.csv
 ```
 
+The `identifier` needs to be replaced with an actual pod's name.  You get that from:
+
+```
+(local workstation) $ kubectl get pods -n operationcode
+```
+
+A sample command to copy the file, with the identifier, looks like this:
+
+```
+(local workstation) $ kubectl cp operationcode/operationcode-backend-64db899b64-7qxfv:/app/user_data.csv ./user_data.csv
+```
+
 You may see a warning along the lines of "tar: Removing leading `/' from member names" - don't worry about it, the file copy will still work.
 
 Now run "ls" in the directory you are currently in on your workstation
