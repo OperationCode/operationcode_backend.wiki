@@ -1,4 +1,6 @@
-*Note:  This applies to users that have access to the Admin dashboard.*
+## Pre-req
+
+You must have access to the Admin dashboard.
 
 ## Creating a new Code School and Location
 
