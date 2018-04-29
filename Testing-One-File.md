@@ -12,12 +12,6 @@ For example, to run the [users_controller_test.rb](https://github.com/OperationC
 docker-compose run web bin/rails test test/controllers/api/v1/users_controller_test.rb
 ```
 
-This can be scoped further (i.e. running one test, or a block of tests).  For example, to run just one test within a test file, append a `:` and _line number_ of where the **test** block begins:
-
-```
-docker-compose run web bin/rails test test/controllers/api/v1/users_controller_test.rb:24
-```
-
 ## Run Entire Test Suite
 
 To run the entire test suite, you will simply call:
