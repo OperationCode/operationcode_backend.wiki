@@ -12,6 +12,7 @@ These are the steps for creating a brand new Code School, **not** adding a new l
 2. In the top navigation, click **Code Schools**
 3. In the far right, click **New Code School**
 4. Fill out the form and create the new code school
+5. For the code school's `Logo` field, see the steps to [Add a Code School Logo](https://github.com/OperationCode/operationcode_frontend/wiki/Adding-a-Code-School-Logo) in the front-end wiki.
 
 That creates the `CodeSchool` record.  Now you'll need to create a `Location` for that `CodeSchool`.
 
